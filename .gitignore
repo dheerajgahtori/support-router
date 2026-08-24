@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+*.egg-info/
+support_router.db
+support_router.db-shm
+support_router.db-wal
+_ledger.json
+.claude/
